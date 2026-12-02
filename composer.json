@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/owmigration",
     "description": "OWMigration for Exponential: versioned up and down migrations for content classes, roles, workflows and object states, run from the command line, with an admin tab that generates the migration code from the existing definitions",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "Exponential", "Exponential 6", "legacy extension", "migrations", "deployment", "content classes", "roles", "workflows", "object states" ],
     "homepage": "https://github.com/se7enxweb/OWMigration",
     "license": "GPL-2.0-only",
@@ -18,13 +18,14 @@
     },
     "require": {
         "php": ">=8.0",
-        "se7enxweb/exponential-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "suggest": {
         "ext-zip": "Needed by the Export all buttons of the code generator",
         "se7enxweb/owscriptlogger": "Required at run time: the OWScriptLogger extension (https://github.com/se7enxweb/OWScriptLogger), which every migration step logs through"
     },
     "extra": {
+        "exponential-extension-name": "owmigration",
         "ezpublish-legacy-extension-name": "owmigration",
         "installer-name": "owmigration"
     }
