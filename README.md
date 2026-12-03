@@ -348,3 +348,5 @@ OWMigration was written by Open Wide (<http://www.openwide.fr>), mainly by Madel
 Simon Boyer and Anis Jrad, from 2013 to 2015 for eZ Publish 4.x, the system that later continued as Exponential.
 7x (<https://se7enx.com>) maintains it for Exponential 6.x and PHP 8. See [CHANGELOG.md](CHANGELOG.md) for the
 changes per release.
+
+**Official status:** Officially Approved for Exponential 6.

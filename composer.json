@@ -25,6 +25,7 @@
         "se7enxweb/owscriptlogger": "Required at run time: the OWScriptLogger extension (https://github.com/se7enxweb/OWScriptLogger), which every migration step logs through"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "exponential-extension-name": "owmigration",
         "ezpublish-legacy-extension-name": "owmigration",
         "installer-name": "owmigration"
